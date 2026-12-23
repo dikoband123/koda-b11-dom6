@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form {
+  position: relative;
+}
+
+.form > input {
+  width: 200px;
+  height: 25px;
+  padding-left: 12px;
+}
+
+.form > button {
+  position: absolute;
+  top: 7px;
+  right: 5px;
+  background: none;
+  border: none;
+}
+
+.form > button > img {
+  height: 14px;
+}
